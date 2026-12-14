@@ -1,50 +1,60 @@
 <div align="center">
 
+<img src="media/veo.png" width="104" alt="Logo de Veo+">
+
 # Veo+ 🇵🇪
 
-**Hecha en Perú para Android TV y Google TV**
+**Televisión en vivo y deportes · Hecha en Perú**
 
-Canales peruanos en vivo, deportes y guía de programación con horarios de Perú.
-
-## Código de Downloader · `9214592`
-
-**[Descargar VeoPlus.apk](https://github.com/alvaroadem/VeoPlus/releases/latest/download/VeoPlus.apk)** · [Ver versiones y verificar la descarga](https://github.com/alvaroadem/VeoPlus/releases)
+Para Android TV y Google TV
 
 </div>
 
-## Cómo instalar Veo+ en tu televisor
+## Instala Veo+ con Downloader
 
-1. Abre **Google Play Store** en tu televisor o TV Box e instala **Downloader by AFTVnews**.
-2. Abre **Downloader** y selecciona el campo para introducir una dirección o un código.
-3. Escribe **`9214592`** y pulsa **Go** o **Ir**.
-4. Espera unos segundos. Downloader te llevará a GitHub y descargará **VeoPlus.apk**.
-5. Pulsa **Instalar**. Si Android solicita permiso, entra en **Ajustes**, permite que **Downloader** instale aplicaciones y vuelve a la descarga para continuar.
-6. Pulsa **Abrir** para iniciar **Veo+**. Después de instalarla, puedes desactivar el permiso de instalación de Downloader.
-
-### Si el código no funciona
-
-Pega este enlace en Downloader o ábrelo en un navegador para descargar el APK directamente desde GitHub.
+Copia este código o escríbelo en tu televisor.
 
 ```text
-https://github.com/alvaroadem/VeoPlus/releases/latest/download/VeoPlus.apk
+9214592
 ```
 
-## Cómo actualizar
+**[Descargar Veo+ con AFTVnews](https://aftv.news/9214592)**
 
-Vuelve a introducir **`9214592`** en Downloader para descargar la versión más reciente. Cuando Android te lo indique, selecciona **Actualizar** sin desinstalar Veo+.
+1. Abre **Google Play Store** en tu televisor o TV Box e instala **Downloader by AFTVnews**.
+2. En **Downloader**, escribe el código en el campo de búsqueda y pulsa **Go** o **Ir**.
+3. Espera a que termine la cuenta atrás y se descargue **VeoPlus.apk**.
+4. Selecciona **Instalar**. Si Android pide permiso, abre **Ajustes**, autoriza a **Downloader** a instalar aplicaciones y vuelve a la descarga.
+5. Pulsa **Abrir**. Después puedes desactivar el permiso de instalación de Downloader.
 
-## Uso con el control remoto
+## Conoce Veo+
 
-| Botón | Acción |
+<div align="center">
+
+<a href="media/veo-intro.mp4"><img src="media/intro.gif" width="560" alt="Animación de inicio de Veo+. Abre el vídeo para escucharlo."></a>
+
+**[▶ Ver la intro con sonido · MP4](media/veo-intro.mp4)**
+
+</div>
+
+Veo+ es una aplicación peruana para ver televisión en vivo desde el sofá. Usa el control remoto para explorar canales, consultar la programación y encontrar partidos.
+
+| Sección | Qué puedes hacer |
 | --- | --- |
-| Flechas | Recorrer los canales y menús |
-| OK | Abrir el canal seleccionado |
-| Mantener OK sobre un canal | Añadirlo a favoritos o quitarlo |
+| **Inicio** | Explora los canales peruanos, filtra por categoría y abre tus favoritos. |
+| **Partidos** | Consulta los encuentros de hoy y los próximos días. Abre el canal cuando la guía confirme la transmisión. |
+| **Guía** | Revisa qué están transmitiendo y qué viene después, en hora de Perú. |
+| **Buscar** | Encuentra un canal por nombre con el teclado en pantalla. |
 
-En **Guía** puedes consultar la programación en hora de Perú. En **Partidos** encontrarás la agenda deportiva.
+## Control remoto
 
-## Compatibilidad
+- Usa las **flechas** para moverte y pulsa **OK** para abrir un canal.
+- Mantén **OK** sobre una tarjeta para añadir o quitar un favorito.
+- Durante la reproducción, pulsa **←** o **→** para cambiar de canal y **↓** para acceder a los controles.
 
-Android TV 6 o posterior y Google TV con procesador ARM de 32 o 64 bits. Se necesita conexión a internet. La versión 1.5.4 es una compilación de prueba con actualización manual.
+## Actualizaciones y compatibilidad
 
-La disponibilidad de los canales y los horarios depende de proveedores externos. Utiliza únicamente las señales para las que tengas autorización.
+Para actualizar, vuelve a usar el mismo código de Downloader y pulsa **Actualizar** cuando Android lo indique. Conserva la instalación anterior para mantener tus favoritos.
+
+La versión 1.5.4 es una compilación de prueba con actualización manual. Requiere Android TV 6 o posterior o Google TV, procesador ARM de 32 o 64 bits y conexión a internet.
+
+La disponibilidad de las señales y los horarios depende de los proveedores externos. Usa únicamente las señales para las que tengas autorización.
