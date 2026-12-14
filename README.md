@@ -2,7 +2,7 @@
 
 <img src="media/veo.png" width="104" alt="Logo de Veo+">
 
-# Veo+ 🇵🇪
+# Veo+ <img src="media/peru.svg" width="36" alt="Bandera del Perú">
 
 **Televisión en vivo y deportes · Hecha en Perú**
 
@@ -31,8 +31,6 @@ Copia este código o escríbelo en tu televisor.
 <div align="center">
 
 <a href="media/veo-intro.mp4"><img src="media/intro.gif" width="560" alt="Animación de inicio de Veo+. Abre el vídeo para escucharlo."></a>
-
-**[▶ Ver la intro con sonido · MP4](media/veo-intro.mp4)**
 
 </div>
 
