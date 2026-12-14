@@ -1,27 +1,50 @@
-# Veo+
+<div align="center">
 
-Televisión en vivo, deportes y programación para Android TV y Google TV.
+# Veo+ 🇵🇪
 
-**[Descargar VeoPlus.apk](https://github.com/alvaroadem/VeoPlus/releases/latest/download/VeoPlus.apk)** · [Versiones y sumas de verificación](https://github.com/alvaroadem/VeoPlus/releases)
+**Hecha en Perú para Android TV y Google TV**
 
-## Instalación en el televisor
+Canales peruanos en vivo, deportes y guía de programación con horarios de Perú.
 
-1. Abre Downloader e introduce el enlace de descarga que aparece abajo.
-2. Cuando termine la descarga, selecciona **Instalar**. Si Android te pide permiso para instalar desde Downloader, puedes revocarlo después.
-3. Abre **Veo+** desde el menú de aplicaciones.
+## Código de Downloader · `9214592`
+
+**[Descargar VeoPlus.apk](https://github.com/alvaroadem/VeoPlus/releases/latest/download/VeoPlus.apk)** · [Ver versiones y verificar la descarga](https://github.com/alvaroadem/VeoPlus/releases)
+
+</div>
+
+## Cómo instalar Veo+ en tu televisor
+
+1. Abre **Google Play Store** en tu televisor o TV Box e instala **Downloader by AFTVnews**.
+2. Abre **Downloader** y selecciona el campo para introducir una dirección o un código.
+3. Escribe **`9214592`** y pulsa **Go** o **Ir**.
+4. Espera unos segundos. Downloader te llevará a GitHub y descargará **VeoPlus.apk**.
+5. Pulsa **Instalar**. Si Android solicita permiso, entra en **Ajustes**, permite que **Downloader** instale aplicaciones y vuelve a la descarga para continuar.
+6. Pulsa **Abrir** para iniciar **Veo+**. Después de instalarla, puedes desactivar el permiso de instalación de Downloader.
+
+### Si el código no funciona
+
+Pega este enlace en Downloader o ábrelo en un navegador para descargar el APK directamente desde GitHub.
 
 ```text
 https://github.com/alvaroadem/VeoPlus/releases/latest/download/VeoPlus.apk
 ```
 
-## Uso con el mando
+## Cómo actualizar
 
-- Usa las flechas para recorrer los canales y pulsa **OK** para ver uno.
-- Mantén **OK** sobre una tarjeta para añadirla a favoritos o quitarla.
-- Consulta **Guía** para ver los horarios de Perú y **Partidos** para explorar la agenda.
+Vuelve a introducir **`9214592`** en Downloader para descargar la versión más reciente. Cuando Android te lo indique, selecciona **Actualizar** sin desinstalar Veo+.
 
-## Compatibilidad y actualizaciones
+## Uso con el control remoto
 
-Android TV 6 o posterior con procesador ARM de 32 o 64 bits. La versión 1.5.4 es una compilación de prueba. Para actualizarla, descarga la versión más reciente desde esta página e instálala sobre la anterior.
+| Botón | Acción |
+| --- | --- |
+| Flechas | Recorrer los canales y menús |
+| OK | Abrir el canal seleccionado |
+| Mantener OK sobre un canal | Añadirlo a favoritos o quitarlo |
 
-La disponibilidad de las señales y la programación depende de proveedores externos. Utiliza únicamente las señales para las que tengas autorización.
+En **Guía** puedes consultar la programación en hora de Perú. En **Partidos** encontrarás la agenda deportiva.
+
+## Compatibilidad
+
+Android TV 6 o posterior y Google TV con procesador ARM de 32 o 64 bits. Se necesita conexión a internet. La versión 1.5.4 es una compilación de prueba con actualización manual.
+
+La disponibilidad de los canales y los horarios depende de proveedores externos. Utiliza únicamente las señales para las que tengas autorización.
