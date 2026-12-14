@@ -43,6 +43,14 @@ Veo+ es una aplicación peruana para ver televisión en vivo desde el sofá. Usa
 | **Guía** | Revisa qué están transmitiendo y qué viene después, en hora de Perú. |
 | **Buscar** | Encuentra un canal por nombre con el teclado en pantalla. |
 
+## Veo+ en tu televisor
+
+| Partido destacado | Canales en vivo |
+| :---: | :---: |
+| [![Inicio con un partido destacado y cuatro canales](media/partido.png)](media/partido.png) | [![Cuadrícula de doce canales con filtros de categoría](media/canales.png)](media/canales.png) |
+
+Selecciona una imagen para ampliarla. Son recreaciones de la interfaz de Veo+ 1.5.4. Los partidos, canales y horarios se muestran a modo de ejemplo.
+
 ## Control remoto
 
 - Usa las **flechas** para moverte y pulsa **OK** para abrir un canal.
