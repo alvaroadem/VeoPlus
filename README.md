@@ -59,8 +59,10 @@ Selecciona una imagen para ampliarla. Son recreaciones de la interfaz de Veo+ 1.
 
 ## Actualizaciones y compatibilidad
 
-Para actualizar, vuelve a usar el mismo código de Downloader y pulsa **Actualizar** cuando Android lo indique. Conserva la instalación anterior para mantener tus favoritos.
+**Si tienes la versión 1.5.4**, usa el código **9214592** en Downloader y pulsa **Actualizar** sin desinstalar Veo+ para conservar tus favoritos.
 
-La versión 1.5.4 es una compilación de prueba con actualización manual. Requiere Android TV 6 o posterior o Google TV, procesador ARM de 32 o 64 bits y conexión a internet.
+**Desde la versión 1.5.5**, Veo+ busca novedades al iniciar. Puedes elegir **Actualizar ahora** o **Más tarde** para posponer el aviso 24 horas. También puedes ir a **Configuración → Buscar actualizaciones**. Si Android solicita permiso para instalar desde Veo+, concédelo y vuelve para confirmar la actualización.
+
+La versión 1.5.5 es una compilación de prueba. Requiere Android TV 6 o posterior o Google TV, procesador ARM de 32 o 64 bits y conexión a internet.
 
 La disponibilidad de las señales y los horarios depende de los proveedores externos. Usa únicamente las señales para las que tengas autorización.
